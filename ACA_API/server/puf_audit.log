@@ -1,0 +1,2 @@
+{"timestamp": "2025-10-23T20:21:08.714588", "device_id": "ACA-Node-001", "coherence": 0.948, "phase_offset": -0.89, "verified": false}
+{"timestamp": "2025-10-23T20:29:14.028606", "device_id": "ACA-Node-001", "coherence": 0.948, "phase_offset": -0.89, "verified": true, "token_ts": 1761251354}
